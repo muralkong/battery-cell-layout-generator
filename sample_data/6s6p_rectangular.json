@@ -1,0 +1,7 @@
+{
+  "series": 6,
+  "parallel": 6,
+  "diameter_mm": 18.0,
+  "gap_mm": 2.0,
+  "layout": "rectangular"
+}

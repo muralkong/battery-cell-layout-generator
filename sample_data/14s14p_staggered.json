@@ -1,0 +1,7 @@
+{
+  "series": 14,
+  "parallel": 14,
+  "diameter_mm": 21.0,
+  "gap_mm": 2.0,
+  "layout": "staggered"
+}

@@ -55,3 +55,9 @@ DXF 숫자는 mm 기준입니다. CAD 가져오기 단위는 mm로 지정하십�
 셀 원 외곽을 다룬 **기하 설계 시제품**입니다. 홀더·케이스·절연물·셀 공차·팽창 여유·열관리 공간은 포함하지 않습니다. 셀의 실제 극성, 버스바 경로·두께·용접부·허용전류는 설계하지 않습니다. 연결 개념도는 각 병렬 그룹이 직렬로 이어진다는 관계만 표현합니다.
 
 테스트는 정렬형/엇갈림형의 경계 치수, 최근접 셀 간격, 전체 원 외곽 포함 여부, 단일 셀, 그룹 수, DXF 원 수와 SVG XML 구조를 검증합니다. 실제 셀/홀더 조립 검증은 수행하지 않았습니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/battery-cell-layout-generator/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/battery-cell-layout-generator/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `battery-cell-layout-generator-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.

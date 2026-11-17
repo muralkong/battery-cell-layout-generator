@@ -1,0 +1,1874 @@
+{
+  "config": {
+    "series": 14,
+    "parallel": 14,
+    "diameter_mm": 21.0,
+    "gap_mm": 2.0,
+    "layout": "staggered"
+  },
+  "cell_count": 196,
+  "center_pitch_mm": 23.0,
+  "row_pitch_mm": 19.918584287042087,
+  "bounds_mm": {
+    "min_x": 0.0,
+    "max_x": 331.5,
+    "min_y": 0.0,
+    "max_y": 279.9415957315471,
+    "width": 331.5,
+    "height": 279.9415957315471
+  },
+  "cells": [
+    {
+      "cell_id": "S01-P01",
+      "series_group": 1,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P02",
+      "series_group": 1,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P03",
+      "series_group": 1,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P04",
+      "series_group": 1,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P05",
+      "series_group": 1,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P06",
+      "series_group": 1,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P07",
+      "series_group": 1,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P08",
+      "series_group": 1,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P09",
+      "series_group": 1,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P10",
+      "series_group": 1,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P11",
+      "series_group": 1,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P12",
+      "series_group": 1,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P13",
+      "series_group": 1,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S01-P14",
+      "series_group": 1,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 10.5,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P01",
+      "series_group": 2,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P02",
+      "series_group": 2,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P03",
+      "series_group": 2,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P04",
+      "series_group": 2,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P05",
+      "series_group": 2,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P06",
+      "series_group": 2,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P07",
+      "series_group": 2,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P08",
+      "series_group": 2,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P09",
+      "series_group": 2,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P10",
+      "series_group": 2,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P11",
+      "series_group": 2,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P12",
+      "series_group": 2,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P13",
+      "series_group": 2,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S02-P14",
+      "series_group": 2,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 30.418584287042087,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P01",
+      "series_group": 3,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P02",
+      "series_group": 3,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P03",
+      "series_group": 3,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P04",
+      "series_group": 3,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P05",
+      "series_group": 3,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P06",
+      "series_group": 3,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P07",
+      "series_group": 3,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P08",
+      "series_group": 3,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P09",
+      "series_group": 3,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P10",
+      "series_group": 3,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P11",
+      "series_group": 3,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P12",
+      "series_group": 3,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P13",
+      "series_group": 3,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S03-P14",
+      "series_group": 3,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 50.337168574084174,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P01",
+      "series_group": 4,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P02",
+      "series_group": 4,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P03",
+      "series_group": 4,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P04",
+      "series_group": 4,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P05",
+      "series_group": 4,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P06",
+      "series_group": 4,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P07",
+      "series_group": 4,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P08",
+      "series_group": 4,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P09",
+      "series_group": 4,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P10",
+      "series_group": 4,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P11",
+      "series_group": 4,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P12",
+      "series_group": 4,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P13",
+      "series_group": 4,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S04-P14",
+      "series_group": 4,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 70.25575286112627,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P01",
+      "series_group": 5,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P02",
+      "series_group": 5,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P03",
+      "series_group": 5,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P04",
+      "series_group": 5,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P05",
+      "series_group": 5,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P06",
+      "series_group": 5,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P07",
+      "series_group": 5,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P08",
+      "series_group": 5,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P09",
+      "series_group": 5,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P10",
+      "series_group": 5,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P11",
+      "series_group": 5,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P12",
+      "series_group": 5,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P13",
+      "series_group": 5,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S05-P14",
+      "series_group": 5,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 90.17433714816835,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P01",
+      "series_group": 6,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P02",
+      "series_group": 6,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P03",
+      "series_group": 6,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P04",
+      "series_group": 6,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P05",
+      "series_group": 6,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P06",
+      "series_group": 6,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P07",
+      "series_group": 6,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P08",
+      "series_group": 6,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P09",
+      "series_group": 6,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P10",
+      "series_group": 6,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P11",
+      "series_group": 6,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P12",
+      "series_group": 6,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P13",
+      "series_group": 6,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S06-P14",
+      "series_group": 6,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 110.09292143521043,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P01",
+      "series_group": 7,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P02",
+      "series_group": 7,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P03",
+      "series_group": 7,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P04",
+      "series_group": 7,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P05",
+      "series_group": 7,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P06",
+      "series_group": 7,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P07",
+      "series_group": 7,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P08",
+      "series_group": 7,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P09",
+      "series_group": 7,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P10",
+      "series_group": 7,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P11",
+      "series_group": 7,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P12",
+      "series_group": 7,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P13",
+      "series_group": 7,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S07-P14",
+      "series_group": 7,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 130.01150572225254,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P01",
+      "series_group": 8,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P02",
+      "series_group": 8,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P03",
+      "series_group": 8,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P04",
+      "series_group": 8,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P05",
+      "series_group": 8,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P06",
+      "series_group": 8,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P07",
+      "series_group": 8,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P08",
+      "series_group": 8,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P09",
+      "series_group": 8,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P10",
+      "series_group": 8,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P11",
+      "series_group": 8,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P12",
+      "series_group": 8,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P13",
+      "series_group": 8,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S08-P14",
+      "series_group": 8,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 149.93009000929462,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P01",
+      "series_group": 9,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P02",
+      "series_group": 9,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P03",
+      "series_group": 9,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P04",
+      "series_group": 9,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P05",
+      "series_group": 9,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P06",
+      "series_group": 9,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P07",
+      "series_group": 9,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P08",
+      "series_group": 9,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P09",
+      "series_group": 9,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P10",
+      "series_group": 9,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P11",
+      "series_group": 9,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P12",
+      "series_group": 9,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P13",
+      "series_group": 9,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S09-P14",
+      "series_group": 9,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 169.8486742963367,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P01",
+      "series_group": 10,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P02",
+      "series_group": 10,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P03",
+      "series_group": 10,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P04",
+      "series_group": 10,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P05",
+      "series_group": 10,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P06",
+      "series_group": 10,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P07",
+      "series_group": 10,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P08",
+      "series_group": 10,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P09",
+      "series_group": 10,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P10",
+      "series_group": 10,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P11",
+      "series_group": 10,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P12",
+      "series_group": 10,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P13",
+      "series_group": 10,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S10-P14",
+      "series_group": 10,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 189.76725858337878,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P01",
+      "series_group": 11,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P02",
+      "series_group": 11,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P03",
+      "series_group": 11,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P04",
+      "series_group": 11,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P05",
+      "series_group": 11,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P06",
+      "series_group": 11,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P07",
+      "series_group": 11,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P08",
+      "series_group": 11,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P09",
+      "series_group": 11,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P10",
+      "series_group": 11,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P11",
+      "series_group": 11,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P12",
+      "series_group": 11,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P13",
+      "series_group": 11,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S11-P14",
+      "series_group": 11,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 209.68584287042086,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P01",
+      "series_group": 12,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P02",
+      "series_group": 12,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P03",
+      "series_group": 12,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P04",
+      "series_group": 12,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P05",
+      "series_group": 12,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P06",
+      "series_group": 12,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P07",
+      "series_group": 12,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P08",
+      "series_group": 12,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P09",
+      "series_group": 12,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P10",
+      "series_group": 12,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P11",
+      "series_group": 12,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P12",
+      "series_group": 12,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P13",
+      "series_group": 12,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S12-P14",
+      "series_group": 12,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 229.60442715746296,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P01",
+      "series_group": 13,
+      "parallel_position": 1,
+      "x_mm": 10.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P02",
+      "series_group": 13,
+      "parallel_position": 2,
+      "x_mm": 33.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P03",
+      "series_group": 13,
+      "parallel_position": 3,
+      "x_mm": 56.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P04",
+      "series_group": 13,
+      "parallel_position": 4,
+      "x_mm": 79.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P05",
+      "series_group": 13,
+      "parallel_position": 5,
+      "x_mm": 102.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P06",
+      "series_group": 13,
+      "parallel_position": 6,
+      "x_mm": 125.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P07",
+      "series_group": 13,
+      "parallel_position": 7,
+      "x_mm": 148.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P08",
+      "series_group": 13,
+      "parallel_position": 8,
+      "x_mm": 171.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P09",
+      "series_group": 13,
+      "parallel_position": 9,
+      "x_mm": 194.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P10",
+      "series_group": 13,
+      "parallel_position": 10,
+      "x_mm": 217.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P11",
+      "series_group": 13,
+      "parallel_position": 11,
+      "x_mm": 240.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P12",
+      "series_group": 13,
+      "parallel_position": 12,
+      "x_mm": 263.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P13",
+      "series_group": 13,
+      "parallel_position": 13,
+      "x_mm": 286.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S13-P14",
+      "series_group": 13,
+      "parallel_position": 14,
+      "x_mm": 309.5,
+      "y_mm": 249.52301144450504,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P01",
+      "series_group": 14,
+      "parallel_position": 1,
+      "x_mm": 22.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P02",
+      "series_group": 14,
+      "parallel_position": 2,
+      "x_mm": 45.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P03",
+      "series_group": 14,
+      "parallel_position": 3,
+      "x_mm": 68.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P04",
+      "series_group": 14,
+      "parallel_position": 4,
+      "x_mm": 91.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P05",
+      "series_group": 14,
+      "parallel_position": 5,
+      "x_mm": 114.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P06",
+      "series_group": 14,
+      "parallel_position": 6,
+      "x_mm": 137.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P07",
+      "series_group": 14,
+      "parallel_position": 7,
+      "x_mm": 160.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P08",
+      "series_group": 14,
+      "parallel_position": 8,
+      "x_mm": 183.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P09",
+      "series_group": 14,
+      "parallel_position": 9,
+      "x_mm": 206.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P10",
+      "series_group": 14,
+      "parallel_position": 10,
+      "x_mm": 229.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P11",
+      "series_group": 14,
+      "parallel_position": 11,
+      "x_mm": 252.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P12",
+      "series_group": 14,
+      "parallel_position": 12,
+      "x_mm": 275.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P13",
+      "series_group": 14,
+      "parallel_position": 13,
+      "x_mm": 298.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    },
+    {
+      "cell_id": "S14-P14",
+      "series_group": 14,
+      "parallel_position": 14,
+      "x_mm": 321.0,
+      "y_mm": 269.4415957315471,
+      "diameter_mm": 21.0
+    }
+  ],
+  "connection_model": {
+    "parallel_groups": [
+      [
+        "S01-P01",
+        "S01-P02",
+        "S01-P03",
+        "S01-P04",
+        "S01-P05",
+        "S01-P06",
+        "S01-P07",
+        "S01-P08",
+        "S01-P09",
+        "S01-P10",
+        "S01-P11",
+        "S01-P12",
+        "S01-P13",
+        "S01-P14"
+      ],
+      [
+        "S02-P01",
+        "S02-P02",
+        "S02-P03",
+        "S02-P04",
+        "S02-P05",
+        "S02-P06",
+        "S02-P07",
+        "S02-P08",
+        "S02-P09",
+        "S02-P10",
+        "S02-P11",
+        "S02-P12",
+        "S02-P13",
+        "S02-P14"
+      ],
+      [
+        "S03-P01",
+        "S03-P02",
+        "S03-P03",
+        "S03-P04",
+        "S03-P05",
+        "S03-P06",
+        "S03-P07",
+        "S03-P08",
+        "S03-P09",
+        "S03-P10",
+        "S03-P11",
+        "S03-P12",
+        "S03-P13",
+        "S03-P14"
+      ],
+      [
+        "S04-P01",
+        "S04-P02",
+        "S04-P03",
+        "S04-P04",
+        "S04-P05",
+        "S04-P06",
+        "S04-P07",
+        "S04-P08",
+        "S04-P09",
+        "S04-P10",
+        "S04-P11",
+        "S04-P12",
+        "S04-P13",
+        "S04-P14"
+      ],
+      [
+        "S05-P01",
+        "S05-P02",
+        "S05-P03",
+        "S05-P04",
+        "S05-P05",
+        "S05-P06",
+        "S05-P07",
+        "S05-P08",
+        "S05-P09",
+        "S05-P10",
+        "S05-P11",
+        "S05-P12",
+        "S05-P13",
+        "S05-P14"
+      ],
+      [
+        "S06-P01",
+        "S06-P02",
+        "S06-P03",
+        "S06-P04",
+        "S06-P05",
+        "S06-P06",
+        "S06-P07",
+        "S06-P08",
+        "S06-P09",
+        "S06-P10",
+        "S06-P11",
+        "S06-P12",
+        "S06-P13",
+        "S06-P14"
+      ],
+      [
+        "S07-P01",
+        "S07-P02",
+        "S07-P03",
+        "S07-P04",
+        "S07-P05",
+        "S07-P06",
+        "S07-P07",
+        "S07-P08",
+        "S07-P09",
+        "S07-P10",
+        "S07-P11",
+        "S07-P12",
+        "S07-P13",
+        "S07-P14"
+      ],
+      [
+        "S08-P01",
+        "S08-P02",
+        "S08-P03",
+        "S08-P04",
+        "S08-P05",
+        "S08-P06",
+        "S08-P07",
+        "S08-P08",
+        "S08-P09",
+        "S08-P10",
+        "S08-P11",
+        "S08-P12",
+        "S08-P13",
+        "S08-P14"
+      ],
+      [
+        "S09-P01",
+        "S09-P02",
+        "S09-P03",
+        "S09-P04",
+        "S09-P05",
+        "S09-P06",
+        "S09-P07",
+        "S09-P08",
+        "S09-P09",
+        "S09-P10",
+        "S09-P11",
+        "S09-P12",
+        "S09-P13",
+        "S09-P14"
+      ],
+      [
+        "S10-P01",
+        "S10-P02",
+        "S10-P03",
+        "S10-P04",
+        "S10-P05",
+        "S10-P06",
+        "S10-P07",
+        "S10-P08",
+        "S10-P09",
+        "S10-P10",
+        "S10-P11",
+        "S10-P12",
+        "S10-P13",
+        "S10-P14"
+      ],
+      [
+        "S11-P01",
+        "S11-P02",
+        "S11-P03",
+        "S11-P04",
+        "S11-P05",
+        "S11-P06",
+        "S11-P07",
+        "S11-P08",
+        "S11-P09",
+        "S11-P10",
+        "S11-P11",
+        "S11-P12",
+        "S11-P13",
+        "S11-P14"
+      ],
+      [
+        "S12-P01",
+        "S12-P02",
+        "S12-P03",
+        "S12-P04",
+        "S12-P05",
+        "S12-P06",
+        "S12-P07",
+        "S12-P08",
+        "S12-P09",
+        "S12-P10",
+        "S12-P11",
+        "S12-P12",
+        "S12-P13",
+        "S12-P14"
+      ],
+      [
+        "S13-P01",
+        "S13-P02",
+        "S13-P03",
+        "S13-P04",
+        "S13-P05",
+        "S13-P06",
+        "S13-P07",
+        "S13-P08",
+        "S13-P09",
+        "S13-P10",
+        "S13-P11",
+        "S13-P12",
+        "S13-P13",
+        "S13-P14"
+      ],
+      [
+        "S14-P01",
+        "S14-P02",
+        "S14-P03",
+        "S14-P04",
+        "S14-P05",
+        "S14-P06",
+        "S14-P07",
+        "S14-P08",
+        "S14-P09",
+        "S14-P10",
+        "S14-P11",
+        "S14-P12",
+        "S14-P13",
+        "S14-P14"
+      ]
+    ],
+    "series_edges": [
+      [
+        "S01",
+        "S02"
+      ],
+      [
+        "S02",
+        "S03"
+      ],
+      [
+        "S03",
+        "S04"
+      ],
+      [
+        "S04",
+        "S05"
+      ],
+      [
+        "S05",
+        "S06"
+      ],
+      [
+        "S06",
+        "S07"
+      ],
+      [
+        "S07",
+        "S08"
+      ],
+      [
+        "S08",
+        "S09"
+      ],
+      [
+        "S09",
+        "S10"
+      ],
+      [
+        "S10",
+        "S11"
+      ],
+      [
+        "S11",
+        "S12"
+      ],
+      [
+        "S12",
+        "S13"
+      ],
+      [
+        "S13",
+        "S14"
+      ]
+    ],
+    "note": "Each row is an equipotential parallel group. Series links are a schematic relationship; polarities, conductor paths, insulation and weld geometry are not designed."
+  },
+  "data_origin": "Calculated geometry from explicitly supplied or demonstration dimensions; no physical measurement."
+}
